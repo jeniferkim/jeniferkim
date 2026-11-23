@@ -17,7 +17,7 @@
 | 프로젝트 | 한 줄 소개 | 역할 | Stack |
 |---|---|---|---|
 | [OISO](https://github.com/oiso-bagi/OISO-FE) | 부산 여행 루트를 저장하고 절약 금액을 기록하는 서비스 | 디자인 + FE 리더 (커밋 77%) | React, TS, TanStack Query, Vanilla Extract |
-| [속삭편지](https://github.com/soksak-letter/soksak-Front) | 익명 편지 기반 감정 공유 서비스 | FE Lead · 디자인 시스템, 협업 규칙 도입 | React, TS, TanStack Query, Zustand, Tailwind |
+| [속삭편지](https://github.com/soksak-letter/soksak-Front) | 익명 편지 기반 감정 공유 서비스 | FE 리더 · 디자인 시스템, 협업 규칙 도입 | React, TS, TanStack Query, Zustand, Tailwind |
 | [rehabAI](https://github.com/jeniferkim/rehab_web_fe)| AI 홈 재활 코치 | PM · Frontend | React, TS, Tailwind |
 | [campus-taxi-mini](https://github.com/jeniferkim/campus-taxi-mini) | 캠퍼스 택시팟 매칭 (MSA) | 풀스택 | React, Node, Nginx, Docker |
 
