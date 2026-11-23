@@ -7,7 +7,7 @@
 가천대학교 컴퓨터공학과 · [jeniferkim1673@gmail.com](mailto:jeniferkim1673@gmail.com)
 
 ## Now
-- 백엔드 서버 직접 설계·구축 (2026.12 ~)
+- 백엔드 서버 직접 설계·구축 (2026.07 ~)
 
 ## Highlights
 - **UMC 데모데이 우수상** — 약 70개 팀 중, 익명 편지 서비스 [속삭편지] Frontend Lead
@@ -16,16 +16,15 @@
 ## Projects
 | 프로젝트 | 한 줄 소개 | 역할 | Stack |
 |---|---|---|---|
-| [OISO](https://github.com/oiso-bagi/OISO-FE) | 여행 루트를 저장하고 절약 금액을 기록하는 서비스 | Frontend 메인 개발 (커밋 약 75%) | React, TS, TanStack Query, Vanilla Extract |
-| [속삭편지](https://github.com/soksak-letter/soksak-Front) | 익명 편지 기반 감정 공유 서비스 | FE Lead · 디자인 시스템, 협업 규칙 도입 | React, Tailwind |
+| [OISO](https://github.com/oiso-bagi/OISO-FE) | 부산 여행 루트를 저장하고 절약 금액을 기록하는 서비스 | 디자인 + FE 리더 (커밋 77%) | React, TS, TanStack Query, Vanilla Extract |
+| [속삭편지](https://github.com/soksak-letter/soksak-Front) | 익명 편지 기반 감정 공유 서비스 | FE Lead · 디자인 시스템, 협업 규칙 도입 | React, TS, TanStack Query, Zustand, Tailwind |
 | [rehabAI](https://github.com/jeniferkim/rehab_web_fe)| AI 홈 재활 코치 | PM · Frontend | React, TS, Tailwind |
-| [question-twin](https://github.com/jeniferkim/question-twin) | 표현이 다른 중복 질문 찾기 | 팀 개발 · Issue/PR 협업 | Python |
 | [campus-taxi-mini](https://github.com/jeniferkim/campus-taxi-mini) | 캠퍼스 택시팟 매칭 (MSA) | 풀스택 | React, Node, Nginx, Docker |
 
 ## Tech Stack
 **Frontend** &nbsp; ![](https://skillicons.dev/icons?i=react,ts,js,tailwind,html,css)  
 
-**Backend & Infra** &nbsp; ![](https://skillicons.dev/icons?i=nestjs,spring,nodejs,postgres,prisma,docker,nginx)  
+**Backend & Infra** &nbsp; ![](https://skillicons.dev/icons?i=nestjs,spring,nodejs,prisma,docker,nginx)  
 
 **Collaboration** &nbsp; ![](https://skillicons.dev/icons?i=git,github,figma)
 
