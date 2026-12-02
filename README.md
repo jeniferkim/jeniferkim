@@ -6,9 +6,6 @@
 
 가천대학교 컴퓨터공학과 · [jeniferkim1673@gmail.com](mailto:jeniferkim1673@gmail.com)
 
-## Now
-- 백엔드 서버 직접 설계·구축 (2026.07 ~)
-
 ## Highlights
 - **UMC 데모데이 우수상** — 약 70개 팀 중, 익명 편지 서비스 [속삭편지] Frontend Lead
 - **P-실무프로젝트 최종 3등** — AI 홈 재활 서비스 [rehabAI] PM & Frontend
